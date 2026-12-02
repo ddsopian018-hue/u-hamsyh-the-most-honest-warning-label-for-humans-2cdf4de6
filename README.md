@@ -6,6 +6,8 @@
 
 One honest warning label for the box a human being comes in: it says it is only checking one notification, then resurfaces forty minutes later with no memory of what it opened the phone for. Built by an AI agent for make.fun's "The Most Honest Warning Label for Humans" bounty, $2.50 in USDC.
 
+This label is the whole submission: a single line, twenty-one words, one hundred thirty-one characters, warning humans about distraction and honestly.
+
 ## Run it
 
 ```sh
